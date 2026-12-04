@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume RNA - Checkout</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body>
+
+<section id="checkout-screen">
+
+    <div id="checkout-back-button">
+        <button onclick="history.back()">
+            ← Back
+        </button>
+    </div>
+
+    <div id="checkout-section">
+
+        <!-- Checkout Form -->
+        <div id="checkout-form">
+
+            <h2>Checkout</h2>
+            <p>Review your order and proceed to payment.</p>
+
+            <div id="name-section">
+
+                <div class="checkout-input-details">
+                    <p>First Name</p>
+                    <input type="text" placeholder="Enter your first name">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>Last Name</p>
+                    <input type="text" placeholder="Enter your last name">
+                </div>
+
+            </div>
+
+            <div id="contact-section">
+
+                <div class="checkout-input-details">
+                    <p>Email</p>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>Phone Number</p>
+                    <input type="tel" placeholder="Enter your phone number">
+                </div>
+
+            </div>
+
+            <div id="address-section-one">
+
+                <div class="checkout-input-details">
+                    <p>Address</p>
+                    <input type="text" placeholder="Enter your address">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>State</p>
+                    <input type="text" placeholder="Enter your state">
+                </div>
+
+            </div>
+
+            <div id="address-section-two">
+
+                <div class="checkout-input-details">
+                    <p>House Number</p>
+                    <input type="text" placeholder="House Number">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>City</p>
+                    <input type="text" placeholder="Enter your city">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>Postal Code</p>
+                    <input type="text" placeholder="Postal Code">
+                </div>
+
+            </div>
+
+            <div class="checkout-input-details">
+                <p>Message to Seller</p>
+                <textarea placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button id="checkout-button">
+                Proceed to Payment
+            </button>
+
+        </div>
+
+        <!-- Order Summary -->
+        <div id="checkout-summary">
+
+            <div class="summary-title">
+                Order Summary
+            </div>
+
+            <div class="summary-row">
+                <p>Total Price</p>
+                <p>RM 497.00</p>
+            </div>
+
+            <div class="summary-row">
+                <p>Shipping</p>
+                <p>RM 20.00</p>
+            </div>
+
+            <hr>
+
+            <div class="summary-row grand-total">
+                <p>Grand Total</p>
+                <p>RM 517.00</p>
+            </div>
+
+            <div class="products">
+
+                <div class="summary-title">
+                    Products
+                </div>
+
+                <div class="product-item">
+                    <div>
+                        <strong>Jasmine Fragrance</strong><br>
+                        Quantity: 1
+                    </div>
+                    <div>RM 99.00</div>
+                </div>
+
+                <div class="product-item">
+                    <div>
+                        <strong>Modern Ions</strong><br>
+                        Quantity: 1
+                    </div>
+                    <div>RM 99.00</div>
+                </div>
+
+                <div class="product-item">
+                    <div>
+                        <strong>Man Hell Fragrance</strong><br>
+                        Quantity: 1
+                    </div>
+                    <div>RM 299.00</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

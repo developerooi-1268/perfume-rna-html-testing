@@ -1,0 +1,245 @@
+/* =========================
+   Shopping terms-and-agreement Terms Page
+========================= */
+
+#terms-and-agreement-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 20px 60px;
+    background: #fff;
+    color: #292929;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    display: none;
+}
+
+#terms-and-agreement-section * {
+    box-sizing: border-box;
+}
+
+/* Back Button */
+
+.terms-and-agreement-back-button {
+    margin-bottom: 20px;
+}
+
+.terms-and-agreement-back-button button {
+    padding: 10px 18px;
+    background: #282886;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.terms-and-agreement-back-button button:hover {
+    background: #19195f;
+    transform: translateX(-3px);
+}
+
+/* Banner */
+
+#terms-and-agreement-second-section {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 12px;
+    isolation: isolate;
+}
+
+#terms-and-agreement-second-section img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+#terms-and-agreement-second-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+#terms-and-agreement-second-section h1 {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Introduction */
+
+.terms-and-agreement-terms-intro {
+    margin: 40px 0 30px;
+}
+
+.terms-and-agreement-terms-intro h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+    color: #20205f;
+}
+
+.terms-and-agreement-terms-intro > p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.terms-and-agreement-terms-updated {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+    color: #777;
+    font-size: 14px;
+}
+
+.terms-and-agreement-terms-updated span {
+    font-size: 18px;
+}
+
+.terms-and-agreement-terms-divider {
+    border: none;
+    border-top: 1px solid #e8e8e8;
+    margin: 25px 0;
+}
+
+/* Table of Contents */
+
+.terms-and-agreement-terms-toc {
+    background: #f7f7fc;
+    border: 1px solid #e8e8f5;
+    padding: 24px;
+    border-radius: 10px;
+    margin-bottom: 35px;
+}
+
+.terms-and-agreement-terms-toc h3 {
+    font-size: 19px;
+    color: #282886;
+    margin: 0 0 15px;
+}
+
+.terms-and-agreement-terms-toc ol {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.terms-and-agreement-terms-toc li {
+    margin: 10px 0;
+    color: #555;
+}
+
+.terms-and-agreement-terms-toc a {
+    color: #444;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.terms-and-agreement-terms-toc a:hover {
+    color: #282886;
+    text-decoration: underline;
+}
+
+/* Terms Content */
+
+.terms-and-agreement-terms-content {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.terms-and-agreement-terms-item {
+    scroll-margin-top: 20px;
+}
+
+.terms-and-agreement-terms-item h3 {
+    color: #282886;
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.terms-and-agreement-terms-item p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 8px 0;
+}
+
+.terms-and-agreement-terms-item ul {
+    padding-left: 22px;
+    color: #666;
+}
+
+.terms-and-agreement-terms-item li {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 7px;
+}
+
+/* Back to Top */
+
+.terms-and-agreement-terms-top {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 11px 22px;
+    background: #282886;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.terms-and-agreement-terms-top:hover {
+    background: #19195f;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    #terms-and-agreement-section {
+        padding: 15px 15px 40px;
+    }
+
+    #terms-and-agreement-second-section {
+        height: 170px;
+    }
+
+    #terms-and-agreement-second-section h1 {
+        font-size: 30px;
+    }
+
+    .terms-and-agreement-terms-intro {
+        margin-top: 30px;
+    }
+
+    .terms-and-agreement-terms-intro h2 {
+        font-size: 23px;
+    }
+
+    .terms-and-agreement-terms-toc {
+        padding: 18px;
+    }
+
+    .terms-and-agreement-terms-item h3 {
+        font-size: 17px;
+    }
+
+    .terms-and-agreement-terms-item p,
+    .terms-and-agreement-terms-item li {
+        font-size: 13px;
+    }
+}

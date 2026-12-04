@@ -1,0 +1,51 @@
+<head>
+    <link rel="stylesheet" href="add-to-cart.css">
+</head>
+<!-- Add to Cart Modal -->
+<div id="outer-container-add-to-cart">
+    <div id="modal">
+
+        <!-- Close Button -->
+        <div id="close-button-container">
+            <button onclick="hideAddToCartModal()">Close</button>
+        </div>
+
+        <!-- Product Information -->
+        <div id="inner-add-to-cart-container">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQcdQcb6yRN0zf4K4jF08_4b5zLlwQDLIeStRApFtpOUca50P_D-UNQAab&s=10"
+                alt="Product"
+            >
+
+            <div id="product-section">
+
+                <div id="product-description-section">
+                    <h2>Product Name</h2>
+                    <b>RM 99.00</b>
+                    <p>Stock left: 20</p>
+                    <p>Product Description</p>
+                </div>
+
+                <!-- Quantity and Add to Cart -->
+                <div id="add-cart-section">
+
+                    <div id="quantity-box">
+                        <p id="quantity-add">+</p>
+                        <p id="quantity-value">1</p>
+                        <p id="quantity-subtract">-</p>
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Cart Notification -->
+<div id="cart-message" class="cart-message"></div>

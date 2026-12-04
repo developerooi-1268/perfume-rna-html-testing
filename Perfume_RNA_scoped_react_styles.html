@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Perfume RNA for fragrance reviews, perfume recommendations, and the latest perfume trends.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Perfume RNA</title>
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/qvbmi5bdp/logo.jpg?updatedAt=1782948541878">
+    <script src="update_home_background.js" type="module" defer></script>
+    <script src="sidebar.js" type="module" defer></script>
+    <script src="cart.js" type="module" defer></script>
+    <script src="screen.js" type="module" defer></script>
+<style>
+
+
+#perfume-rna-app,
+#perfume-rna-app * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#perfume-rna-app {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HomeScreen Styles */
+
+#perfume-rna-app header {
+    color: white;
+    background-color: rgb(50, 56, 79);
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+#perfume-rna-app #header-part-1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+    margin-left: 20px;
+}
+
+#perfume-rna-app #header-part-2 {
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 500px) {
+    #perfume-rna-app #header-part-2 {
+        display: none;
+    }
+}
+
+#perfume-rna-app #first-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin-top: 50px;
+}
+
+#perfume-rna-app #first-content img {
+    height: 50px;
+    width: auto;
+}
+
+#perfume-rna-app #first-content a {
+    text-decoration: none;
+    color: #000;
+    margin: 0 10px;
+    font-size: 1rem;
+}
+
+#perfume-rna-app #right-menu-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Responsive navigation */
+
+#perfume-rna-app #first-content {
+    gap: 18px;
+}
+
+#perfume-rna-app #middle-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(8px, 1.5vw, 22px);
+}
+
+#perfume-rna-app #first-content #middle-menu-header a {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+    padding: 9px 3px;
+    color: #30384a;
+    font-size: 0.96rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: color 0.25s ease;
+}
+
+#perfume-rna-app #first-content #middle-menu-header a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 100%;
+    height: 2px;
+    background: rgb(181, 125, 163);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.25s ease;
+}
+
+#perfume-rna-app #first-content #middle-menu-header a:hover,
+#perfume-rna-app #first-content #middle-menu-header a:focus-visible {
+    color: rgb(181, 125, 163);
+}
+
+#perfume-rna-app #first-content #middle-menu-header a:hover::after,
+#perfume-rna-app #first-content #middle-menu-header a:focus-visible::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+#perfume-rna-app #right-menu-header {
+    flex-shrink: 0;
+    gap: 17px;
+}
+
+#perfume-rna-app #right-menu-header > i {
+    color: #30384a;
+    font-size: 1.08rem;
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+#perfume-rna-app #right-menu-header > i:hover {
+    color: rgb(181, 125, 163);
+    transform: translateY(-1px);
+}
+
+#perfume-rna-app #login-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 9px 16px;
+    border: 1px solid #30384a;
+    border-radius: 999px;
+    background: #30384a;
+    color: #fff;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+#perfume-rna-app #login-button:hover {
+    background: rgb(181, 125, 163);
+    border-color: rgb(181, 125, 163);
+    transform: translateY(-1px);
+}
+
+#perfume-rna-app #login-button:focus-visible,
+#perfume-rna-app #hamburger-button:focus-visible,
+#perfume-rna-app #mobile-sidebar a:focus-visible {
+    outline: 3px solid rgb(181, 125, 163);
+    outline-offset: 3px;
+}
+
+/* Hamburger button */
+
+#perfume-rna-app #hamburger-button {
+    display: none;
+    position: relative;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #30384a;
+    cursor: pointer;
+    z-index: 1202;
+}
+
+#perfume-rna-app #hamburger-button .hamburger-line {
+    position: absolute;
+    left: 9px;
+    width: 24px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: top 0.28s ease, transform 0.28s ease, opacity 0.18s ease;
+}
+
+#perfume-rna-app #hamburger-button .hamburger-line:nth-child(1) {
+    top: 12px;
+}
+
+#perfume-rna-app #hamburger-button .hamburger-line:nth-child(2) {
+    top: 20px;
+}
+
+#perfume-rna-app #hamburger-button .hamburger-line:nth-child(3) {
+    top: 28px;
+}
+
+#perfume-rna-app #hamburger-button.is-open .hamburger-line:nth-child(1) {
+    top: 20px;
+    transform: rotate(45deg);
+}
+
+#perfume-rna-app #hamburger-button.is-open .hamburger-line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0.3);
+}
+
+#perfume-rna-app #hamburger-button.is-open .hamburger-line:nth-child(3) {
+    top: 20px;
+    transform: rotate(-45deg);
+}
+
+/* Sidebar overlay */
+
+#perfume-rna-app #sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1198;
+    background: rgba(12, 15, 24, 0.48);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.28s ease, visibility 0.28s ease;
+}
+
+#perfume-rna-app #sidebar-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Mobile sidebar */
+
+#perfume-rna-app #mobile-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1201;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: min(82vw, 330px);
+    height: 100dvh;
+    padding: 26px 22px;
+    background: #fff;
+    box-shadow: 8px 0 28px rgba(0, 0, 0, 0.12);
+    transform: translateX(-105%);
+    visibility: hidden;
+    transition: transform 0.3s ease, visibility 0.3s ease;
+}
+
+#perfume-rna-app #mobile-sidebar.is-open {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+#perfume-rna-app #sidebar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 22px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #ece8e0;
+}
+
+#perfume-rna-app #sidebar-heading strong {
+    color: #30384a;
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Animated X inside sidebar */
+
+#perfume-rna-app #sidebar-heading #hamburger-button {
+    display: inline-block;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    margin: -8px -8px -8px 0;
+    color: #30384a;
+    z-index: 1203;
+}
+
+#perfume-rna-app #mobile-sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 13px;
+    border-radius: 9px;
+    color: #30384a;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+
+#perfume-rna-app #mobile-sidebar a:hover {
+    padding-left: 18px;
+    background: #f7f3eb;
+    color: rgb(193, 163, 183);
+}
+
+#perfume-rna-app #mobile-sidebar a i {
+    width: 20px;
+    color: rgb(181, 125, 163);
+    text-align: center;
+}
+
+#perfume-rna-app.sidebar-open {
+    overflow: hidden;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 800px) {
+    #perfume-rna-app #first-content {
+        justify-content: space-between;
+        gap: 10px;
+        padding: 9px 14px;
+    }
+
+    #perfume-rna-app #first-content > img {
+        order: 0;
+        height: clamp(36px, 7vw, 46px);
+        max-width: 38vw;
+        object-fit: contain;
+        flex-shrink: 1;
+    }
+
+    #perfume-rna-app #right-menu-header {
+        order: 1;
+        margin-left: auto;
+        gap: 10px;
+    }
+
+    #perfume-rna-app #right-menu-header .fa-cart-shopping {
+        display: none;
+    }
+
+    #perfume-rna-app #hamburger-button {
+        display: inline-block;
+        order: 2;
+        flex: 0 0 42px;
+    }
+
+    #perfume-rna-app #middle-menu-header {
+        display: none;
+    }
+
+    #perfume-rna-app #login-button {
+        min-height: 36px;
+        padding: 8px 11px;
+        font-size: 0.84rem;
+    }
+}
+
+@media (max-width: 420px) {
+    #perfume-rna-app #first-content {
+        gap: 7px;
+        padding-inline: 9px;
+    }
+
+    #perfume-rna-app #hamburger-button {
+        flex-basis: 36px;
+        width: 36px;
+        height: 40px;
+        padding: 7px;
+    }
+
+    #perfume-rna-app #hamburger-button .hamburger-line {
+        left: 6px;
+        width: 23px;
+    }
+
+    #perfume-rna-app #first-content > img {
+        max-width: 31vw;
+        height: 34px;
+    }
+
+    #perfume-rna-app #right-menu-header {
+        gap: 7px;
+    }
+
+    #perfume-rna-app #login-button {
+        gap: 5px;
+        min-height: 34px;
+        padding: 7px 9px;
+        font-size: 0.78rem;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    #perfume-rna-app #hamburger-button .hamburger-line,
+    #perfume-rna-app #sidebar-overlay,
+    #perfume-rna-app #mobile-sidebar,
+    #perfume-rna-app #first-content #middle-menu-header a,
+    #perfume-rna-app #first-content #middle-menu-header a::after,
+    #perfume-rna-app #right-menu-header > i,
+    #perfume-rna-app #login-button,
+    #perfume-rna-app #mobile-sidebar a {
+        transition: none !important;
+    }
+}
+
+
+
+</style>
+</head>
+
+<body>
+    <div id="perfume-rna-app">
+    <header id="home-banner">
+        <div id="header-part-1">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+        <div id="header-part-2">
+            <p>Free shipping on orders over RM100 !!!</p>
+        </div>
+    </header>
+    
+    <section id="first-content" aria-label="Main navigation">
+        <img src="https://ik.imagekit.io/qvbmi5bdp/slogan.png?updatedAt=1782948541911" alt="Perfume RNA">
+
+        <nav id="middle-menu-header" aria-label="Main menu">
+            <a href="#" onclick="if (typeof openCollectionsScreen === 'function') { openCollectionsScreen(); } return false;">Menu</a>
+            <a href="#third-content">About</a>
+            <a href="#footer-section">Contact</a>
+        </nav>
+        
+        <div id="right-menu-header" aria-label="Quick actions">
+            <i class="fa-solid fa-cart-shopping" role="button" tabindex="0" aria-label="Open shopping cart" title="Shopping cart" onclick="openCartScreen()" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openCartScreen(); }"></i>
+            <button id="login-button" type="button" onclick="if (typeof openLoginScreen === 'function') { openLoginScreen(); } else { alert('Connect the Login button to your login screen.'); }">
+                <i class="fa-regular fa-user" aria-hidden="true"></i>
+                <span>Login</span>
+            </button>
+        </div>
+
+        <button id="hamburger-button" type="button" aria-label="Open navigation menu" aria-controls="mobile-sidebar" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </section>
+
+    <div id="sidebar-overlay" aria-hidden="true"></div>
+    <aside id="mobile-sidebar" aria-label="Mobile navigation" aria-hidden="true" inert>
+        <div id="sidebar-heading">
+            <strong>Perfume RNA</strong>
+        </div>
+        <a href="#" data-sidebar-link onclick="if (typeof openCollectionsScreen === 'function') { openCollectionsScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-grip" aria-hidden="true"></i><span>Menu</span>
+        </a>
+        <a href="#third-content" data-sidebar-link>
+            <i class="fa-regular fa-circle-user" aria-hidden="true"></i><span>About</span>
+        </a>
+        <a href="#footer-section" data-sidebar-link>
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i><span>Contact</span>
+        </a>
+        <a href="#" data-sidebar-link onclick="if (typeof openCartScreen === 'function') { openCartScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>Shopping Cart</span>
+        </a>
+    </aside>
+    </div>
+</body>
+</html>

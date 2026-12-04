@@ -1,0 +1,165 @@
+#collections-screen-root,
+        #collections-screen-root * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        #collections-screen-root {
+            font-family: Arial, Helvetica, sans-serif;
+            display: none;
+        }
+
+        /* Collection Screen Styles */
+        #collections-screen-root #product-collections-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Back Button */
+        #collections-screen-root #collection-back-section {
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        #collections-screen-root #collection-back-section button {
+            background: #282886;
+            color: #fff;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: .3s;
+            font-size: 16px;
+        }
+
+        #collections-screen-root #collection-back-section button:hover {
+            background: #1d1d66;
+        }
+
+        /* Hero Section */
+        #collections-screen-root #product-collections-second-section {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        #collections-screen-root #product-collections-second-section img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        #collections-screen-root #product-collections-second-section::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .45);
+        }
+
+        #collections-screen-root #product-collections-second-section h1 {
+            position: relative;
+            z-index: 2;
+            color: #fff;
+            font-size: 45px;
+            letter-spacing: 2px;
+        }
+
+        /* Products */
+        #collections-screen-root .products-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        #collections-screen-root .collections-section-product {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        #collections-screen-root .collections-section-product:hover {
+            transform: translateY(-5px);
+        }
+
+        #collections-screen-root .collections-section-product img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        #collections-screen-root .product-stars {
+            margin-bottom: 12px;
+        }
+
+        #collections-screen-root .product-stars i {
+            color: #FFD700;
+        }
+
+        #collections-screen-root .collections-section-product p {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        #collections-screen-root .product-price {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        #collections-screen-root .product-price b {
+            color: #282886;
+            font-size: 22px;
+        }
+
+        #collections-screen-root .product-price del {
+            color: gray;
+        }
+
+        #collections-screen-root .collections-section-product button {
+            background: #282886;
+            color: #fff;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        #collections-screen-root .collections-section-product button:hover {
+            background: #1d1d66;
+        }
+
+        @media (max-width: 600px) {
+            #collections-screen-root #product-collections-second-section h1 {
+                font-size: 32px;
+            }
+
+            #collections-screen-root .products-container {
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 20px;
+            }
+
+            #collections-screen-root .collections-section-product img {
+                max-width: 100%;
+            }
+        }

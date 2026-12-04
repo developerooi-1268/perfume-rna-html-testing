@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-16">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Perfume RNA for fragrance reviews, perfume recommendations, and the latest perfume trends.">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Perfume RNA</title>
+
+    <link rel="icon" type="image/png" href="https://ik.imagekit.io/qvbmi5bdp/logo.jpg?updatedAt=1782948541878">
+
+    <link rel="stylesheet" type="text/css" href="cart.css">
+    <link rel="stylesheet" type="text/css" href="checkout.css">
+    <link rel="stylesheet" href="add-to-cart.css">
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="collections.css">
+    <link rel="stylesheet" href="payment.css">
+    <link rel="stylesheet" href="terms.css">
+    <link rel="stylesheet" href="order_tracking.css">
+
+<script src="update_home_background.js" defer></script>
+<script src="sidebar.js" defer></script>
+<script src="screen.js" defer></script>
+<script src="add-to-cart.js" defer></script>
+</head>
+
+<body>
+
+    <div id="homepage-screen-root">
+    <!-- HEADER AND RESPONSIVE NAVIGATION -->
+
+    <header id="home-banner">
+        <div id="header-part-1">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+        <div id="header-part-2">
+            <p>Free shipping on orders over RM100 !!!</p>
+        </div>
+    </header>
+    
+    <section id="first-content" aria-label="Main navigation">
+        <img src="https://ik.imagekit.io/qvbmi5bdp/slogan.png?updatedAt=1782948541911" alt="Perfume RNA">
+
+        <nav id="middle-menu-header" aria-label="Main menu">
+            <a href="#" onclick="if (typeof openCollectionsScreen === 'function') { openCollectionsScreen(); } return false;">Menu</a>
+            <a href="#third-content">About</a>
+            <a href="#footer-section">Contact</a>
+            <a href="/fallback" id="order-tracking-href">My Orders</a>
+        </nav>
+        
+        <div id="right-menu-header" aria-label="Quick actions">
+            <i class="fa-solid fa-cart-shopping" role="button" tabindex="0" aria-label="Open shopping cart" title="Shopping cart" onclick="openCartScreen()" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openCartScreen(); }"></i>
+            <button id="login-button" type="button" onclick="if (typeof openLoginScreen === 'function') { openLoginScreen(); } else { alert('Connect the Login button to your login screen.'); }">
+                <i class="fa-regular fa-user" aria-hidden="true"></i>
+                <span>Login</span>
+            </button>
+        </div>
+
+        <button id="hamburger-button" type="button" aria-label="Open navigation menu" aria-controls="mobile-sidebar" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </section>
+
+    <div id="sidebar-overlay" aria-hidden="true"></div>
+    <aside id="mobile-sidebar" aria-label="Mobile navigation" aria-hidden="true" inert>
+        <div id="sidebar-heading">
+            <strong>Perfume RNA</strong>
+        </div>
+        <a href="#" data-sidebar-link onclick="if (typeof openCollectionsScreen === 'function') { openCollectionsScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-grip" aria-hidden="true"></i><span>Menu</span>
+        </a>
+        <a href="#third-content" data-sidebar-link>
+            <i class="fa-regular fa-circle-user" aria-hidden="true"></i><span>About</span>
+        </a>
+        <a href="#footer-section" data-sidebar-link>
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i><span>Contact</span>
+        </a>
+        <a href="#" data-sidebar-link onclick="if (typeof openCartScreen === 'function') { openCartScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>Shopping Cart</span>
+        </a>
+        <a href="#" data-sidebar-link onclick="if (typeof openCartScreen === 'function') { openTermScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-file-contract" aria-hidden="true"></i><span>Terms &amp; Conditions</span>
+        </a>
+        <a href="#" data-sidebar-link onclick="if (typeof openCartScreen === 'function') { openTermScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-user-shield" aria-hidden="true"></i><span>Privacy Policy</span>
+        </a>
+    </aside>
+
+    <!-- HERO SECTION -->
+
+    <section id="second-content">
+
+        <img
+            id="home-background"
+            src="https://ik.imagekit.io/qvbmi5bdp/background-1.png?updatedAt=1782948541949"
+            alt="Background"
+        >
+
+        <div class="content">
+
+            <h1>Welcome to Perfume RNA</h1>
+
+            <p>
+                We specialize in providing high-quality perfumes
+                that cater to your unique style and personality.
+                Explore our collection and find your signature scent today!
+            </p>
+
+            <button onclick="openCollectionsScreen();//document.getElementById('fifth-content').scrollIntoView({behavior:'smooth'})">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <br>
+
+    <!-- WHY CHOOSE US -->
+
+    <section id="second-half-content">
+
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtG2Dj2ooyrIpWAeOzOgQ7vQ5XssxOjA__Zx5z8JeJEw&s=10"
+            alt="Perfume background"
+        >
+
+        <div class="content">
+
+            <span class="subtitle">DISCOVER THE DIFFERENCE</span>
+
+            <h1>Why choose <span>us?</span></h1>
+
+            <div class="divider"></div>
+
+            <p>
+                We believe in delivering exceptional quality,
+                outstanding service, and an experience you can trust.
+                Discover what makes us different.
+            </p>
+
+            <a href="#third-content" class="learn-more">
+                Learn More →
+            </a>
+
+        </div>
+
+    </section>
+    <br>
+
+
+    <!-- FEATURES -->
+
+    <section id="third-content">
+
+        <div class="detail-third-content">
+
+            <div>
+                <i class="fa-solid fa-thumbs-up" style="font-size: 24px; color: #ff83e8;"></i>
+            </div>
+
+            <h2>Best Quality</h2>
+
+            <p>
+                We use only the finest ingredients to create our perfumes,
+                ensuring a superior scent experience.
+            </p>
+
+        </div>
+
+
+        <div class="detail-third-content">
+
+            <div>
+                <i class="fa-solid fa-truck" style="font-size: 24px; color: #ff83e8;"></i>
+            </div>
+
+            <h2>Fast Delivery</h2>
+
+            <p>
+                We offer fast and reliable delivery services
+                to get your favorite perfumes to you quickly.
+            </p>
+
+        </div>
+
+
+        <div class="detail-third-content">
+
+            <div>
+                <i class="fa-solid fa-info-circle" style="font-size: 24px; color: #ff83e8;"></i>
+            </div>
+
+            <h2>About This Page</h2>
+
+            <p>
+                This is a simple web page created as an example.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PERFUME CATEGORIES -->
+
+    <section id="fourth-content">
+
+        <div>
+            <img src="https://pagpackaging.com/wp-content/uploads/2024/11/Guerlain12.png" alt="Category 1">
+            <p>Category 1</p>
+        </div>
+
+        <div>
+            <img src="https://i.pinimg.com/736x/87/36/2f/87362f854b3c47462c79787e71e108a6.jpg" alt="Category 2">
+            <p>Category 2</p>
+        </div>
+
+        <div>
+            <img src="https://custompackingco.com/wp-content/uploads/2025/09/gold-perfume-bottle.webp" alt="Category 3">
+            <p>Category 3</p>
+        </div>
+
+        <div>
+            <img src="https://m.media-amazon.com/images/I/71MB8uwz2lL.jpg" alt="Category 4">
+            <p>Category 4</p>
+        </div>
+
+    </section>
+
+
+    <!-- RECOMMENDED PRODUCTS -->
+
+    <section id="fifth-content">
+
+        <h1>Products you may like</h1>
+
+        <div>
+
+            <!-- Product 1 -->
+
+            <div class="home-product">
+
+                <img src="https://ik.imagekit.io/qvbmi5bdp/Jasmine-Fragrance.png" alt="Jasmine Fragrance">
+
+                <div class="product-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p>Jasmine Fragrance Perfume</p>
+
+                <div class="product-price">
+                    <b>RM12.00</b>
+                    <del>RM30.00</del>
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+
+            <div class="home-product">
+
+                <img src="https://ik.imagekit.io/qvbmi5bdp/CedarWood.png" alt="CedarWood">
+
+                <div class="product-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+
+                <p>CedarWood Fragrance Perfume</p>
+
+                <div class="product-price">
+                    <b>RM4.50</b>
+                    <del>RM7.90</del>
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+
+            <div class="home-product">
+
+                <img src="https://i.pinimg.com/736x/87/36/2f/87362f854b3c47462c79787e71e108a6.jpg" alt="Product 3">
+
+                <div class="product-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p>Product 3</p>
+
+                <div class="product-price">
+                    <b>RM4.00</b>
+                    <del>RM10.00</del>
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+
+            <div class="home-product">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQcdQcb6yRN0zf4K4jF08_4b5zLlwQDLIeStRApFtpOUca50P_D-UNQAab&s=10" alt="Product 4">
+
+                <div class="product-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+
+                <p>Product 4</p>
+
+                <div class="product-price">
+                    <b>RM5.00</b>
+                    <del>RM6.00</del>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <section id="footer-section">
+
+        <div id="footer-info-site">
+
+            <div>
+                <i class="fa-brands fa-instagram" style="color: white; font-size: 20px;"></i>
+                <b>rna-offcial</b>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-phone" style="color: white; font-size: 20px;"></i>
+                <b>0123456789</b>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-envelope" style="color: white; font-size: 20px;"></i>
+                <b>abishek0523g@gmail.com</b>
+            </div>
+
+        </div>
+
+
+        <div id="footer-socials">
+
+            <h2>Follow me on social media</h2>
+
+            <br>
+
+            <p>
+                We are active on various social media platforms.
+                Connect with us!
+            </p>
+
+            <br>
+
+            <p>Read here: <b id="terms_policy_bold" onclick="openTermScreen()">Terms and Agreement</b></p>
+
+            <br>
+            <br>
+
+            <b>Copyright © 2026 Perfume RNA. All rights reserved.</b>
+
+        </div>
+
+    </section>
+    </div>
+
+    <div id="collections-screen-root">
+        <!-- Collections Screen -->
+        <section id="product-collections-section">
+
+            <!-- Back Button -->
+            <div id="collection-back-section">
+                <button onclick="closeCollectionsScreen()">
+                    <i class="fa-solid fa-arrow-left"></i> Back
+                </button>
+            </div>
+
+            <!-- Banner -->
+            <div id="product-collections-second-section">
+                <img src="https://ik.imagekit.io/qvbmi5bdp/Background-collections-section.jpg" alt="Background">
+                <h1>All Collections</h1>
+            </div>
+
+            <!-- Products -->
+            <div class="products-container">
+
+                <div class="collections-section-product">
+                    <img src="https://ik.imagekit.io/qvbmi5bdp/Bergamot.png" alt="Product">
+                    <div class="product-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>Bergamot Perfume</p>
+                    <div class="product-price">
+                        <b>RM4.00</b>
+                        <del>RM10.00</del>
+                    </div>
+                    <button onclick="showAddToCartModal()">Add to Cart</button>
+                </div>
+
+                <div class="collections-section-product">
+                    <img src="https://ik.imagekit.io/qvbmi5bdp/CedarWood.png" alt="Product">
+                    <div class="product-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>CedarWood</p>
+                    <div class="product-price">
+                        <b>RM8.00</b>
+                        <del>RM15.00</del>
+                    </div>
+                    <button onclick="showAddToCartModal()">Add to Cart</button>
+                </div>
+
+                <div class="collections-section-product">
+                    <img src="https://ik.imagekit.io/qvbmi5bdp/Jasmine-Fragrance.png" alt="Product">
+                    <div class="product-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p>Jasmine Fragrance Perfume</p>
+                    <div class="product-price">
+                        <b>RM12.00</b>
+                        <del>RM18.00</del>
+                    </div>
+                    <button onclick="showAddToCartModal()">Add to Cart</button>
+                </div>
+
+                <div class="collections-section-product">
+                    <img src="https://i.pinimg.com/736x/87/36/2f/87362f854b3c47462c79787e71e108a6.jpg" alt="Product">
+                    <div class="product-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p>Product 4</p>
+                    <div class="product-price">
+                        <b>RM20.00</b>
+                        <del>RM30.00</del>
+                    </div>
+                    <button onclick="showAddToCartModal()">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+
+    <section id="checkout-screen">
+
+    <div id="checkout-back-button">
+        <button onclick="closeCheckoutScreen()">
+            ← Back
+        </button>
+    </div>
+
+    <div id="checkout-section">
+
+        <!-- Checkout Form -->
+        <div id="checkout-form">
+
+            <h2>Checkout</h2>
+            <p>Review your order and proceed to payment.</p>
+
+            <div id="name-section">
+
+                <div class="checkout-input-details">
+                    <p>First Name</p>
+                    <input type="text" placeholder="Enter your first name">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>Last Name</p>
+                    <input type="text" placeholder="Enter your last name">
+                </div>
+
+            </div>
+
+            <div id="contact-section">
+
+                <div class="checkout-input-details">
+                    <p>Email</p>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>Phone Number</p>
+                    <input type="tel" placeholder="Enter your phone number">
+                </div>
+
+            </div>
+
+            <div id="address-section-one">
+
+                <div class="checkout-input-details">
+                    <p>Address</p>
+                    <input type="text" placeholder="Enter your address">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>State</p>
+                    <input type="text" placeholder="Enter your state">
+                </div>
+
+            </div>
+
+            <div id="address-section-two">
+
+                <div class="checkout-input-details">
+                    <p>House Number</p>
+                    <input type="text" placeholder="House Number">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>City</p>
+                    <input type="text" placeholder="Enter your city">
+                </div>
+
+                <div class="checkout-input-details">
+                    <p>Postal Code</p>
+                    <input type="text" placeholder="Postal Code">
+                </div>
+
+            </div>
+
+            <div class="checkout-input-details">
+                <p>Message to Seller</p>
+                <textarea placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button id="checkout-button" onclick="openPaymentSuccessScreen()">
+                Proceed to Payment
+            </button>
+
+        </div>
+
+        <!-- Order Summary -->
+        <div id="checkout-summary">
+
+            <div class="summary-title">
+                Order Summary
+            </div>
+
+            <div class="summary-row">
+                <p>Total Price</p>
+                <p>RM 497.00</p>
+            </div>
+
+            <div class="summary-row">
+                <p>Shipping</p>
+                <p>RM 20.00</p>
+            </div>
+
+            <hr>
+
+            <div class="summary-row grand-total">
+                <p>Grand Total</p>
+                <p>RM 517.00</p>
+            </div>
+
+            <div class="products">
+
+                <div class="summary-title">
+                    Products
+                </div>
+
+                <div class="product-item">
+                    <div>
+                        <strong>Jasmine Fragrance</strong><br>
+                        Quantity: 1
+                    </div>
+                    <div>RM 99.00</div>
+                </div>
+
+                <div class="product-item">
+                    <div>
+                        <strong>Modern Ions</strong><br>
+                        Quantity: 1
+                    </div>
+                    <div>RM 99.00</div>
+                </div>
+
+                <div class="product-item">
+                    <div>
+                        <strong>Man Hell Fragrance</strong><br>
+                        Quantity: 1
+                    </div>
+                    <div>RM 299.00</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Add to Cart Modal -->
+<div id="outer-container-add-to-cart">
+    <div id="modal">
+
+        <!-- Close Button -->
+        <div id="close-button-container">
+            <button onclick="hideAddToCartModal()">Close</button>
+        </div>
+
+        <!-- Product Information -->
+        <div id="inner-add-to-cart-container">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQcdQcb6yRN0zf4K4jF08_4b5zLlwQDLIeStRApFtpOUca50P_D-UNQAab&s=10"
+                alt="Product"
+            >
+
+            <div id="product-section">
+
+                <div id="product-description-section">
+                    <h2>Product Name</h2>
+                    <b>RM 99.00</b>
+                    <p>Stock left: 20</p>
+                    <p>Product Description</p>
+                </div>
+
+                <!-- Quantity and Add to Cart -->
+                <div id="add-cart-section">
+
+                    <div id="quantity-box">
+                        <p id="quantity-add">+</p>
+                        <p id="quantity-value">1</p>
+                        <p id="quantity-subtract">-</p>
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Cart Notification -->
+<div id="cart-message" class="cart-message"></div>
+
+
+<div id="cart-screen-root">
+<section id="cart-section">
+
+    <div class="cart-back-button">
+        <button onclick="closeCartScreen()">← Back</button>
+    </div>
+
+    <br>
+
+    <div id="cart-second-section">
+        <img
+            src="https://ik.imagekit.io/qvbmi5bdp/Background-collections-section.jpg"
+            alt="Background"
+        >
+        <h1>Shopping Cart</h1>
+    </div>
+
+    <div class="cart-title">
+        <h3>Your Cart</h3>
+        <hr>
+    </div>
+
+    <!-- Item 1 -->
+    <div class="cart-items">
+        <img
+            src="https://axeo-theme.myshopify.com/cdn/shop/products/HomeProduct2-1_medium.jpg?v=1595582982"
+            alt="Modern Chair"
+        >
+
+        <div class="cart-item-details">
+            <h3>Modern Chair</h3>
+            <p>Comfortable fabric chair for your living room.</p>
+            <b>RM 99.00</b>
+
+            <div class="cart-item-quantity-box">
+                <button class="cart-quantity-add">+</button>
+                <span class="cart-quantity-value">1</span>
+                <button class="cart-quantity-subtract">−</button>
+            </div>
+
+            <button class="remove-btn">Remove</button>
+        </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="cart-items">
+        <img
+            src="https://axeo-theme.myshopify.com/cdn/shop/products/HomeProduct2-1_medium.jpg?v=1595582982"
+            alt="Wooden Table"
+        >
+
+        <div class="cart-item-details">
+            <h3>Wooden Table</h3>
+            <p>Premium solid wood coffee table.</p>
+            <b>RM 199.00</b>
+
+            <div class="cart-item-quantity-box">
+                <button class="cart-quantity-add">+</button>
+                <span class="cart-quantity-value">2</span>
+                <button class="cart-quantity-subtract">−</button>
+            </div>
+
+            <button class="remove-btn">Remove</button>
+        </div>
+    </div>
+
+    <div class="cart-summary">
+        <h2>Total: RM 497.00</h2>
+        <button class="checkout-btn" onclick="openCheckoutScreen()">
+            Proceed to Checkout
+        </button>
+    </div>
+
+</section>
+</div>
+
+<!--Payment Success-->
+<section id="payment-success-screen">
+        <i class="fa-solid fa-circle-check" style="color: green; font-size: 100px;"></i>
+        <h1>Payment Success!</h1>
+        <p>Thank you for ordering from Perfume RNA.</p>
+        <button onclick="closePaymentSuccessScreen()">Go back</button>
+</section>
+
+<!--Payment Unsuccessful-->
+<section id="payment-unsuccessful-screen">
+        <i class="fa-solid fa-circle-xmark" style="color: red; font-size: 100px;"></i>
+        <h1>Payment Unsuccessful!</h1>
+        <p>Please try again.</p>
+        <button>Go back</button>
+</section>
+
+
+<!--Terms-->
+<section id="terms-and-agreement-section">
+
+    <!-- Back Button -->
+    <div class="terms-and-agreement-back-button">
+        <button type="button" onclick="closeTermScreen()">
+            ← Back
+        </button>
+    </div>
+
+    <!-- Banner -->
+    <div id="terms-and-agreement-second-section">
+        <img
+            src="https://ik.imagekit.io/qvbmi5bdp/Background-collections-section.jpg"
+            alt=""
+        >
+        <h1>Terms &amp; Conditions</h1>
+    </div>
+
+    <!-- Introduction -->
+    <div class="terms-and-agreement-terms-intro">
+
+        <h2>Terms and Conditions</h2>
+
+        <p>
+            Welcome to our online store. These Terms and Conditions
+            explain the rules and guidelines that apply when you
+            access our website, browse our products, or make a purchase.
+            By using our website, you acknowledge that you have read
+            and understood these terms.
+        </p>
+
+        <div class="terms-and-agreement-terms-updated">
+            <span>📅</span>
+            <p>Last updated: 30 November 2026</p>
+        </div>
+
+    </div>
+
+    <hr class="terms-and-agreement-terms-divider">
+
+    <!-- Table of Contents -->
+    <div class="terms-and-agreement-terms-toc">
+
+        <h3>On This Page</h3>
+
+        <ol>
+            <li><a href="#terms-and-agreement-terms-1">General Information</a></li>
+            <li><a href="#terms-and-agreement-terms-2">Account Registration</a></li>
+            <li><a href="#terms-and-agreement-terms-3">Products and Pricing</a></li>
+            <li><a href="#terms-and-agreement-terms-4">Orders and Payments</a></li>
+            <li><a href="#terms-and-agreement-terms-5">Shipping and Delivery</a></li>
+            <li><a href="#terms-and-agreement-terms-6">Cancellation and Refunds</a></li>
+            <li><a href="#terms-and-agreement-terms-7">Privacy and Personal Information</a></li>
+            <li><a href="#terms-and-agreement-terms-8">Website Usage</a></li>
+            <li><a href="#terms-and-agreement-terms-9">Limitation of Liability</a></li>
+            <li><a href="#terms-and-agreement-terms-10">Changes to These Terms</a></li>
+            <li><a href="#terms-and-agreement-terms-11">Contact Information</a></li>
+        </ol>
+
+    </div>
+
+    <!-- Terms Content -->
+    <div class="terms-and-agreement-terms-content">
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-1">
+            <h3>1. General Information</h3>
+
+            <p>
+                This website is operated by our online store. Throughout
+                the website, the terms "we", "us", and "our" refer to
+                the store and its operators.
+            </p>
+
+            <p>
+                By accessing or using our website, you agree to comply
+                with these Terms and Conditions. If you do not agree
+                with any part of these terms, please discontinue
+                using our website.
+            </p>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-2">
+            <h3>2. Account Registration</h3>
+
+            <p>
+                Customers may be required to register an account
+                before accessing certain features or completing
+                purchases.
+            </p>
+
+            <ul>
+                <li>You must provide accurate and complete registration information.</li>
+                <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+                <li>You should notify us if you suspect unauthorised access to your account.</li>
+                <li>You must not use another person's account without permission.</li>
+            </ul>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-3">
+            <h3>3. Products and Pricing</h3>
+
+            <p>
+                We aim to ensure that all product descriptions,
+                images, specifications, and prices displayed on
+                our website are accurate.
+            </p>
+
+            <ul>
+                <li>Product availability may change without prior notice.</li>
+                <li>Product images are provided for illustration and may differ slightly from actual products.</li>
+                <li>Prices are displayed in the applicable currency shown on our website.</li>
+                <li>We reserve the right to correct genuine pricing or listing errors.</li>
+            </ul>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-4">
+            <h3>4. Orders and Payments</h3>
+
+            <p>
+                When placing an order, you agree to provide accurate
+                billing, delivery, and contact information.
+            </p>
+
+            <ul>
+                <li>Orders are subject to product availability and payment verification.</li>
+                <li>An order confirmation does not necessarily mean that the order has been dispatched.</li>
+                <li>Payments must be completed using the payment methods supported by our website.</li>
+                <li>We may contact you if additional information is required to verify an order.</li>
+                <li>Orders may be cancelled or rejected where there is a legitimate reason, subject to applicable law.</li>
+            </ul>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-5">
+            <h3>5. Shipping and Delivery</h3>
+
+            <p>
+                We aim to process and deliver orders within the
+                estimated delivery timeframe displayed during
+                the purchasing process.
+            </p>
+
+            <ul>
+                <li>Delivery estimates are not guaranteed unless expressly stated.</li>
+                <li>Customers must provide a complete and accurate delivery address.</li>
+                <li>Additional delivery charges, if applicable, will be communicated before checkout.</li>
+                <li>Delivery delays caused by circumstances outside our reasonable control may occur.</li>
+            </ul>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-6">
+            <h3>6. Cancellation and Refunds</h3>
+
+            <p>
+                Cancellation and refund requests will be handled
+                according to our applicable refund and return policy
+                and the consumer protection laws that apply.
+            </p>
+
+            <ul>
+                <li>Customers should contact us as soon as possible when requesting an order cancellation.</li>
+                <li>Refund eligibility may depend on the order status and reason for the request.</li>
+                <li>Approved refunds will be processed through the applicable payment method or another agreed method.</li>
+                <li>Any applicable return conditions will be communicated to customers.</li>
+            </ul>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-7">
+            <h3>7. Privacy and Personal Information</h3>
+
+            <p>
+                We respect the privacy of our customers and take
+                reasonable steps to protect personal information
+                collected through our website.
+            </p>
+
+            <p>
+                Personal information may be used for purposes such as
+                processing orders, arranging deliveries, providing
+                customer support, maintaining accounts, and fulfilling
+                legal obligations.
+            </p>
+
+            <p>
+                Please refer to our Privacy Policy for further
+                information about how personal data is collected,
+                used, stored, and protected.
+            </p>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-8">
+            <h3>8. Website Usage</h3>
+
+            <p>
+                Customers agree to use our website responsibly and
+                must not engage in activities that could compromise
+                its security, availability, or functionality.
+            </p>
+
+            <ul>
+                <li>You must not attempt to gain unauthorised access to our systems.</li>
+                <li>You must not interfere with website operations.</li>
+                <li>You must not submit false, misleading, or fraudulent information.</li>
+                <li>You must not use our website for unlawful activities.</li>
+            </ul>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-9">
+            <h3>9. Limitation of Liability</h3>
+
+            <p>
+                To the extent permitted by applicable law, we are
+                not responsible for losses arising from circumstances
+                beyond our reasonable control.
+            </p>
+
+            <p>
+                Nothing in these terms excludes or limits any
+                liability or consumer rights that cannot legally
+                be excluded or limited under applicable law.
+            </p>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-10">
+            <h3>10. Changes to These Terms</h3>
+
+            <p>
+                We may update these Terms and Conditions from time
+                to time to reflect changes to our services,
+                business operations, or applicable legal requirements.
+            </p>
+
+            <p>
+                Updated terms will be published on this page together
+                with a revised update date. Continued use of the
+                website after changes take effect is subject to
+                the updated terms, where permitted by law.
+            </p>
+        </div>
+
+        <div class="terms-and-agreement-terms-item" id="terms-and-agreement-terms-11">
+            <h3>11. Contact Information</h3>
+
+            <p>
+                If you have questions, concerns, or requests
+                regarding these Terms and Conditions, please
+                contact our customer support team.
+            </p>
+
+            <p>
+                Email: support@example.com
+            </p>
+
+            <p>
+                We will make reasonable efforts to respond
+                to enquiries within an appropriate timeframe.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#terms-and-agreement-section" class="terms-and-agreement-terms-top">
+        ↑ Back to Top
+    </a>
+
+</section>
+
+
+<!--Order tracking-->
+<section id="order-section">
+
+        <!-- Back Button -->
+        <div class="order-back-button">
+            <button type="button" onclick="closeOrderScreen()">
+                <span aria-hidden="true">←</span>
+                <span>Back</span>
+            </button>
+        </div>
+
+        <!-- Banner with Dark Overlay -->
+        <div id="order-second-section">
+            <img
+                src="https://ik.imagekit.io/qvbmi5bdp/Background-collections-section.jpg"
+                alt=""
+            >
+            <h1>Order Tracking</h1>
+        </div>
+
+        <!-- Section Heading -->
+        <div class="order-title">
+            <h2>Your Orders</h2>
+            <p>View your purchases and order information.</p>
+            <hr>
+        </div>
+
+        <!-- Order List -->
+        <div id="order-tracker-main-content">
+
+            <!-- Order Card -->
+            <article class="order-outer-container">
+
+                <!-- Order Header -->
+                <div class="order-header">
+                    <div>
+                        <p class="order-date">
+                            Ordered on 21 February 2023
+                        </p>
+                        <p class="order-reference">
+                            Order ID: #123456
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="order-product-row">
+
+                    <img
+                        class="order-product-image"
+                        src="https://placehold.co/200x200/f3f3f8/282886?text=Product"
+                        alt="Product Name"
+                        loading="lazy"
+                    >
+
+                    <div class="order-product-details">
+                        <p>Product Name</p>
+                        <p class="order-product-description">
+                            Product description
+                        </p>
+                        <h3>RM 40.00</h3>
+                    </div>
+
+                    <span class="order-product-quantity">
+                        Qty: 2
+                    </span>
+
+                </div>
+
+                <!-- Payment and Order Status -->
+                <div class="order-information">
+
+                    <div class="order-info-item">
+                        <p>Payment Status</p>
+                        <span class="order-status status-pending">
+                            Pending
+                        </span>
+                    </div>
+
+                    <div class="order-info-item">
+                        <p>Order Status</p>
+                        <span class="order-status status-pending">
+                            Pending
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- Additional Details at Bottom of Card -->
+                <div class="order-additional-details">
+
+                    <h4>Order Details</h4>
+
+                    <div class="order-details-grid">
+
+                        <div class="order-detail-item">
+                            <span class="order-detail-label">
+                                Estimated arrival date
+                            </span>
+                            <span class="order-detail-value">
+                                28 February 2023
+                            </span>
+                        </div>
+
+                        <div class="order-detail-item">
+                            <span class="order-detail-label">
+                                Payment Method
+                            </span>
+                            <span class="order-detail-value">
+                                Online Payment
+                            </span>
+                        </div>
+
+                        <div class="order-detail-item">
+                            <span class="order-detail-label">
+                                Delivery Address
+                            </span>
+                            <span class="order-detail-value">
+                                123 Example Street, Kuala Lumpur
+                            </span>
+                        </div>
+
+                        <div class="order-detail-item">
+                            <span class="order-detail-label">
+                                Shipping Method
+                            </span>
+                            <span class="order-detail-value">
+                                Standard Delivery
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Price Summary -->
+                <div class="order-price-summary">
+
+                    <div class="order-price-row">
+                        <span>Subtotal (2 items)</span>
+                        <span>RM 80.00</span>
+                    </div>
+
+                    <div class="order-price-row">
+                        <span>Delivery Fee</span>
+                        <span>RM 0.00</span>
+                    </div>
+
+                    <div class="order-total-row">
+                        <span>Total Amount</span>
+                        <strong>RM 80.00</strong>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Duplicate the article above for additional orders -->
+
+        </div>
+
+    </section>
+
+</body>
+<script>
+    document.getElementById('order-tracking-href').addEventListener('click', function(event) {
+    event.preventDefault();
+    // Your custom logic here
+    console.log('Link clicked, no redirect!');
+    openOrderScreen();
+  });
+</script>
+</html>
