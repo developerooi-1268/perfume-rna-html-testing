@@ -21,6 +21,8 @@
     <link rel="stylesheet" href="payment.css">
     <link rel="stylesheet" href="terms.css">
     <link rel="stylesheet" href="order_tracking.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="sign_up.css">
 
 <script src="update_home_background.js" defer></script>
 <script src="sidebar.js" defer></script>
@@ -75,6 +77,9 @@
         <div id="sidebar-heading">
             <strong>Perfume RNA</strong>
         </div>
+        <a href="#" data-sidebar-link onclick="if (typeof openLoginScreen === 'function') { openSignUpScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-person" aria-hidden="true"></i><span>Sign Up</span>
+        </a>
         <a href="#" data-sidebar-link onclick="if (typeof openCollectionsScreen === 'function') { openCollectionsScreen(); } closeMobileSidebar(); return false;">
             <i class="fa-solid fa-grip" aria-hidden="true"></i><span>Menu</span>
         </a>
@@ -86,6 +91,9 @@
         </a>
         <a href="#" data-sidebar-link onclick="if (typeof openCartScreen === 'function') { openCartScreen(); } closeMobileSidebar(); return false;">
             <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span>Shopping Cart</span>
+        </a>
+        <a href="#" data-sidebar-link onclick="if (typeof openOrderScreen === 'function') { openOrderScreen(); } closeMobileSidebar(); return false;">
+            <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i><span>My orders</span>
         </a>
         <a href="#" data-sidebar-link onclick="if (typeof openCartScreen === 'function') { openTermScreen(); } closeMobileSidebar(); return false;">
             <i class="fa-solid fa-file-contract" aria-hidden="true"></i><span>Terms &amp; Conditions</span>
@@ -1211,6 +1219,304 @@
 
     </section>
 
+    <!--Sign up Screen-->
+<div id="sign_up">
+
+<!-- LEFT: LOGIN PANEL -->
+
+<div class="sign_up__panel">
+
+    <!-- Back Button -->
+    <button
+      class="sign_up__back-button"
+      type="button"
+      onclick="openSignUpScreen()"
+    >
+      &#8592; Back
+    </button>
+
+
+
+<div class="sign_up__content">
+
+<!-- Logo / Image Placeholder -->
+
+<header class="sign_up__logo">
+
+<img
+src="https://ik.imagekit.io/qvbmi5bdp/logo.jpg?updatedAt=1782948541878"
+alt="Perfume Atelier Logo"
+>
+
+<h1>A new perfume!</h1>
+
+<p>
+New to Perfume RNA? Sign up now!
+</p>
+
+</header>
+
+
+<!-- Login Form -->
+
+<form
+class="sign_up__form"
+action="/login"
+method="POST"
+>
+
+<!-- Email -->
+
+<div class="sign_up__field">
+
+<label
+class="sign_up__label"
+for="login-email"
+>
+Email
+</label>
+
+<input
+class="sign_up__input"
+type="email"
+id="login-email"
+name="email"
+placeholder="Enter your email address"
+autocomplete="email"
+required
+>
+
+</div>
+
+
+<!-- Password -->
+
+<div class="sign_up__field">
+
+<label
+class="sign_up__label"
+for="login-password"
+>
+Password
+</label>
+
+<input
+class="sign_up__input"
+type="password"
+id="login-password"
+name="password"
+placeholder="Enter your password"
+autocomplete="current-password"
+required
+>
+
+</div>
+
+<!-- Terms and Conditions Checkbox -->
+<div class="sign_up__terms">
+    <label class="sign_up__terms-label">
+        <input
+            type="checkbox"
+            name="agree_terms"
+            required
+        >
+        I agree to the
+        <a href="/terms" target="_blank">Terms &amp; Conditions and Privacy Policy</a>
+    </label>
+</div>
+
+
+<!-- Login Button -->
+
+<button
+class="sign_up__button"
+type="submit"
+onclick="openSignUpScreen()"
+>
+Sign Up
+</button>
+
+
+<!-- Terms -->
+
+<p class="sign_up__terms">
+By continuing, you agree to our
+<a href="/terms" id="terms-redirect">Terms &amp; Conditions and Privacy Policy</a>.
+</p>
+
+</form>
+
+
+<!-- Sign Up -->
+
+<p class="sign_up__signup">
+Already have an account?
+<a href="/loginr" id="login-page-redirect">Login in now</a>
+</p>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT: IMAGE -->
+
+<div
+class="sign_up__visual"
+aria-hidden="true"
+>
+
+<img
+src="https://ik.imagekit.io/oxecxqz8ww/Indigo%20Lock%20and%20Perfume%20Atelier.png"
+alt=""
+>
+
+</div>
+
+</div>
+
+ <!--Login Page Screen-->
+<div id="login-page">
+
+<!-- LEFT: LOGIN PANEL -->
+
+<div class="login-page__panel">
+
+    <!-- Back Button -->
+    <button
+      class="login-page__back-button"
+      type="button"
+      onclick="closeLoginScreen()"
+    >
+      &#8592; Back
+    </button>
+
+
+
+<div class="login-page__content">
+
+<!-- Logo / Image Placeholder -->
+
+<header class="login-page__logo">
+
+<img
+src="https://ik.imagekit.io/qvbmi5bdp/logo.jpg?updatedAt=1782948541878"
+alt="Perfume Atelier Logo"
+>
+
+<h1>Unlock new Perfume!</h1>
+
+<p>
+Welcome back. Please enter your details to continue.
+</p>
+
+</header>
+
+
+<!-- Login Form -->
+
+<form
+class="login-page__form"
+action="/login"
+method="POST"
+>
+
+<!-- Email -->
+
+<div class="login-page__field">
+
+<label
+class="login-page__label"
+for="login-email"
+>
+Email
+</label>
+
+<input
+class="login-page__input"
+type="email"
+id="login-email"
+name="email"
+placeholder="Enter your email address"
+autocomplete="email"
+required
+>
+
+</div>
+
+
+<!-- Password -->
+
+<div class="login-page__field">
+
+<label
+class="login-page__label"
+for="login-password"
+>
+Password
+</label>
+
+<input
+class="login-page__input"
+type="password"
+id="login-password"
+name="password"
+placeholder="Enter your password"
+autocomplete="current-password"
+required
+>
+
+</div>
+
+
+<!-- Login Button -->
+
+<button
+class="login-page__button"
+type="submit"
+>
+Login
+</button>
+
+
+<!-- Terms -->
+
+<p class="login-page__terms">
+By continuing, you agree to our
+<a href="/terms">Terms and Conditions</a>.
+</p>
+
+</form>
+
+
+<!-- Sign Up -->
+
+<p class="login-page__signup">
+Don't have an account?
+<a href="/register" id="sign-up-page-redirect">Sign up now</a>
+</p>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT: IMAGE -->
+
+<div
+class="login-page__visual"
+aria-hidden="true"
+>
+
+<img
+src="https://ik.imagekit.io/oxecxqz8ww/Indigo%20Lock%20and%20Perfume%20Atelier.png"
+alt=""
+>
+
+</div>
+
+</div>
+
 </body>
 <script>
     document.getElementById('order-tracking-href').addEventListener('click', function(event) {
@@ -1218,6 +1524,20 @@
     // Your custom logic here
     console.log('Link clicked, no redirect!');
     openOrderScreen();
+  });
+
+  document.getElementById('sign-up-page-redirect').addEventListener('click', function(event) {
+    event.preventDefault();
+    // Your custom logic here
+    console.log('Link clicked, no redirect!');
+    openSignUpScreen();
+  });
+
+  document.getElementById('login-page-redirect').addEventListener('click', function(event) {
+    event.preventDefault();
+    // Your custom logic here
+    console.log('Link clicked, no redirect!');
+    openLoginScreen();
   });
 </script>
 </html>
