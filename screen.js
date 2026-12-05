@@ -8,6 +8,8 @@ var homeScreen = [document.getElementById('footer-section'), document.getElement
                       document.getElementById('fifth-content')];
 var termScreen = document.getElementById('terms-and-agreement-section');
 const orderSection = document.getElementById("order-section");
+const signUpSection = document.getElementById("sign_up");
+const loginSection = document.getElementById("login-page");
 
 function closeOrderScreen() {
     orderSection.style.display = "none";
@@ -22,6 +24,38 @@ function openOrderScreen() {
             element.style.display = "none";
     });
 }
+
+function closeLoginScreen() {
+    loginSection.style.display = "none";
+    homeScreen.forEach(element => {
+            element.style.display = "flex";
+    });
+}
+
+function openLoginScreen() {
+    loginSection.style.display = "flex";
+    signUpSection.style.display = "none";
+    homeScreen.forEach(element => {
+            element.style.display = "none";
+    });
+}
+
+function closeSignUpScreen() {
+    signUpSection.style.display = "none";
+    homeScreen.forEach(element => {
+            element.style.display = "flex";
+    });
+}
+
+function openSignUpScreen() {
+    signUpSection.style.display = "flex";
+    loginSection.style.display = "none";
+    homeScreen.forEach(element => {
+            element.style.display = "none";
+    });
+}
+
+
 
 function openTermScreen() {
         termScreen.style.display = "block";
